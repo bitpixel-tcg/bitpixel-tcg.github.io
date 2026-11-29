@@ -496,9 +496,10 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-11-25",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-11-29"
   },
   {
     "id": "english-charmander-44-black-star-promo-sealed-mint-257867937917",
@@ -847,10 +848,11 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-11-21",
     "theme": "blue",
-    "availableTo": "2026-11-28T21:56:13.000Z"
+    "availableTo": "2026-11-28T21:56:13.000Z",
+    "endedAt": "2026-11-29"
   },
   {
     "id": "english-unbroken-bonds-marshadow-machamp-tag-team-257861414953",
