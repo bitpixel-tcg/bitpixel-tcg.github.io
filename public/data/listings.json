@@ -1,5 +1,67 @@
 [
   {
+    "id": "japanese-151-gengar-094-165-holo-rare-mint-conditi-257885851076",
+    "ebayItemId": "257885851076",
+    "title": "Japanese 151 Gengar 094/165 Holo Rare Mint Condition Read Desc.",
+    "description": "",
+    "game": "Pokémon",
+    "category": "Singles",
+    "productType": "Singles",
+    "language": "Japanese",
+    "condition": "Ungraded",
+    "seller": "Blue Byte",
+    "price": {
+      "amount": 2.0,
+      "currency": "GBP",
+      "prefix": "Buy It Now"
+    },
+    "images": [
+      "https://i.ebayimg.com/images/g/7FgAAeSwCfVrE0mE/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/pDIAAeSwJLZrE0mR/s-l1600.jpg"
+    ],
+    "marketplace": "eBay",
+    "marketplaceUrl": "https://www.ebay.co.uk/itm/257885851076?_skw=pokemon&hash=item3c0b31cdc4:g:7FgAAeSwCfVrE0mE",
+    "tags": [
+      "pokémon",
+      "singles"
+    ],
+    "featured": false,
+    "status": "available",
+    "createdAt": "2026-12-05",
+    "theme": "blue"
+  },
+  {
+    "id": "japanese-151-wartortle-008-165-pokeball-reverse-ho-257885855825",
+    "ebayItemId": "257885855825",
+    "title": "Japanese 151 Wartortle 008/165 Pokeball Reverse Holo Mint Condition Read Desc.",
+    "description": "",
+    "game": "Pokémon",
+    "category": "Singles",
+    "productType": "Singles",
+    "language": "Japanese",
+    "condition": "Ungraded",
+    "seller": "Blue Byte",
+    "price": {
+      "amount": 2.0,
+      "currency": "GBP",
+      "prefix": "Buy It Now"
+    },
+    "images": [
+      "https://i.ebayimg.com/images/g/9u4AAeSwAxxrE0pE/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/rIUAAeSwWM1rE0sT/s-l1600.jpg"
+    ],
+    "marketplace": "eBay",
+    "marketplaceUrl": "https://www.ebay.co.uk/itm/257885855825?_skw=pokemon&hash=item3c0b31e051:g:9u4AAeSwAxxrE0pE",
+    "tags": [
+      "pokémon",
+      "singles"
+    ],
+    "featured": false,
+    "status": "available",
+    "createdAt": "2026-12-05",
+    "theme": "blue"
+  },
+  {
     "id": "yuka-morii-vintage-whismur-132-147-supreme-victors-257882562910",
     "ebayItemId": "257882562910",
     "title": "Yuka Morii Vintage Whismur 132/147 Supreme Victors MP Condition Read Desc",
@@ -810,10 +872,11 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-11-28",
     "theme": "blue",
-    "availableTo": "2026-12-04T22:38:39.000Z"
+    "availableTo": "2026-12-04T22:38:39.000Z",
+    "endedAt": "2026-12-05"
   },
   {
     "id": "vintage-entei-h8-aquapolis-e-reader-cosmos-holo-ra-257875643638",
@@ -842,10 +905,11 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-11-28",
     "theme": "blue",
-    "availableTo": "2026-12-04T23:35:30.000Z"
+    "availableTo": "2026-12-04T23:35:30.000Z",
+    "endedAt": "2026-12-05"
   },
   {
     "id": "english-twilight-masquerade-greninja-ex-106-167-mi-257875416492",
@@ -1196,9 +1260,10 @@
       "sealed"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-11-23",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-05"
   },
   {
     "id": "pokemon-bulk-lot-330-cards-total-mint-condition-ch-257866529256",
