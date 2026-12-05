@@ -1,5 +1,36 @@
 [
   {
+    "id": "yuka-morii-magneton-japanese-151-082-165-mint-cond-257886924946",
+    "ebayItemId": "257886924946",
+    "title": "Yuka Morii Magneton Japanese 151 082/165 Mint Condition Read Desc.",
+    "description": "",
+    "game": "Pokémon",
+    "category": "Singles",
+    "productType": "Singles",
+    "language": "Japanese",
+    "condition": "Ungraded",
+    "seller": "Blue Byte",
+    "price": {
+      "amount": 1.17,
+      "currency": "GBP",
+      "prefix": "Buy It Now"
+    },
+    "images": [
+      "https://i.ebayimg.com/images/g/p7oAAeSwTO9rFHI9/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/VusAAeSwuy5rFHJJ/s-l1600.jpg"
+    ],
+    "marketplace": "eBay",
+    "marketplaceUrl": "https://www.ebay.co.uk/itm/257886924946?_skw=pokemon&hash=item3c0b423092:g:p7oAAeSwTO9rFHI9",
+    "tags": [
+      "pokémon",
+      "singles"
+    ],
+    "featured": false,
+    "status": "available",
+    "createdAt": "2026-12-05",
+    "theme": "blue"
+  },
+  {
     "id": "japanese-151-gengar-094-165-holo-rare-mint-conditi-257885851076",
     "ebayItemId": "257885851076",
     "title": "Japanese 151 Gengar 094/165 Holo Rare Mint Condition Read Desc.",
@@ -822,10 +853,11 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-11-28",
     "theme": "blue",
-    "availableTo": "2026-12-05T17:42:54.000Z"
+    "availableTo": "2026-12-05T17:42:54.000Z",
+    "endedAt": "2026-12-05"
   },
   {
     "id": "vintage-rare-pokemon-collection-varied-condition-l-257875589469",
@@ -1833,7 +1865,7 @@
     "condition": "Ungraded",
     "seller": "Blue Byte",
     "price": {
-      "amount": 1.5,
+      "amount": 1.17,
       "currency": "GBP",
       "prefix": "Buy It Now"
     },
