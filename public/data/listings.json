@@ -755,10 +755,11 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-11-28",
     "theme": "blue",
-    "availableTo": "2026-12-05T17:29:22.000Z"
+    "availableTo": "2026-12-05T17:29:22.000Z",
+    "endedAt": "2026-12-05"
   },
   {
     "id": "vintage-team-magma-s-aggron-7-95-lp-nm-condition-r-257876556675",
@@ -787,10 +788,11 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-11-28",
     "theme": "blue",
-    "availableTo": "2026-12-05T17:37:04.000Z"
+    "availableTo": "2026-12-05T17:37:04.000Z",
+    "endedAt": "2026-12-05"
   },
   {
     "id": "vintage-gengar-5-92-ex-legend-maker-holo-rare-hp-c-257876559325",
