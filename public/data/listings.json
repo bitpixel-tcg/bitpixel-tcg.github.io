@@ -1,5 +1,222 @@
 [
   {
+    "id": "japanese-jolteon-135-165-sv2a-151-mint-condition-r-257887756255",
+    "ebayItemId": "257887756255",
+    "title": "Japanese Jolteon 135/165 SV2A 151 Mint Condition Read Desc.",
+    "description": "",
+    "game": "Pokémon",
+    "category": "Singles",
+    "productType": "Singles",
+    "language": "Japanese",
+    "condition": "Ungraded",
+    "seller": "Blue Byte",
+    "price": {
+      "amount": 1.2,
+      "currency": "GBP",
+      "prefix": "Buy It Now"
+    },
+    "images": [
+      "https://i.ebayimg.com/images/g/4egAAeSwgG9rFVoU/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/JWwAAeSwpJRrFVoa/s-l1600.jpg"
+    ],
+    "marketplace": "eBay",
+    "marketplaceUrl": "https://www.ebay.co.uk/itm/257887756255?_skw=pokemon&hash=item3c0b4edfdf:g:4egAAeSwgG9rFVoU",
+    "tags": [
+      "pokémon",
+      "singles"
+    ],
+    "featured": false,
+    "status": "available",
+    "createdAt": "2026-12-06",
+    "theme": "blue"
+  },
+  {
+    "id": "japanese-vaporeon-134-165-sv2a-151-mint-condition-257887756928",
+    "ebayItemId": "257887756928",
+    "title": "Japanese Vaporeon 134/165 SV2A 151 Mint Condition Read Desc.",
+    "description": "",
+    "game": "Pokémon",
+    "category": "Singles",
+    "productType": "Singles",
+    "language": "Japanese",
+    "condition": "Ungraded",
+    "seller": "Blue Byte",
+    "price": {
+      "amount": 1.2,
+      "currency": "GBP",
+      "prefix": "Buy It Now"
+    },
+    "images": [
+      "https://i.ebayimg.com/images/g/6Q0AAeSwfLRrFVq6/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/BLsAAeSwTqhrFVrA/s-l1600.jpg"
+    ],
+    "marketplace": "eBay",
+    "marketplaceUrl": "https://www.ebay.co.uk/itm/257887756928?_skw=pokemon&hash=item3c0b4ee280:g:6Q0AAeSwfLRrFVq6",
+    "tags": [
+      "pokémon",
+      "singles"
+    ],
+    "featured": false,
+    "status": "available",
+    "createdAt": "2026-12-06",
+    "theme": "blue"
+  },
+  {
+    "id": "charmander-004-165-japanese-151-mint-condition-rea-257887754152",
+    "ebayItemId": "257887754152",
+    "title": "Charmander 004/165 Japanese 151 Mint Condition Read Desc.",
+    "description": "",
+    "game": "Pokémon",
+    "category": "Singles",
+    "productType": "Singles",
+    "language": "Japanese",
+    "condition": "Ungraded",
+    "seller": "Blue Byte",
+    "price": {
+      "amount": 1.17,
+      "currency": "GBP",
+      "prefix": "Buy It Now"
+    },
+    "images": [
+      "https://i.ebayimg.com/images/g/BiIAAeSwKFJrFVic/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/8b8AAeSwv81rFVik/s-l1600.jpg"
+    ],
+    "marketplace": "eBay",
+    "marketplaceUrl": "https://www.ebay.co.uk/itm/257887754152?_skw=pokemon&hash=item3c0b4ed7a8:g:BiIAAeSwKFJrFVic",
+    "tags": [
+      "pokémon",
+      "singles"
+    ],
+    "featured": false,
+    "status": "available",
+    "createdAt": "2026-12-06",
+    "theme": "blue"
+  },
+  {
+    "id": "yuka-morii-magnemite-081-165-japanese-151-mint-con-257887753154",
+    "ebayItemId": "257887753154",
+    "title": "Yuka Morii Magnemite 081/165 Japanese 151 Mint Condition Read Desc.",
+    "description": "",
+    "game": "Pokémon",
+    "category": "Singles",
+    "productType": "Singles",
+    "language": "Japanese",
+    "condition": "Ungraded",
+    "seller": "Blue Byte",
+    "price": {
+      "amount": 1.17,
+      "currency": "GBP",
+      "prefix": "Buy It Now"
+    },
+    "images": [
+      "https://i.ebayimg.com/images/g/9G8AAeSwOk1rFVfP/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/3VcAAeSwWq1rFVfX/s-l1600.jpg"
+    ],
+    "marketplace": "eBay",
+    "marketplaceUrl": "https://www.ebay.co.uk/itm/257887753154?_skw=pokemon&hash=item3c0b4ed3c2:g:9G8AAeSwOk1rFVfP",
+    "tags": [
+      "pokémon",
+      "singles"
+    ],
+    "featured": false,
+    "status": "available",
+    "createdAt": "2026-12-06",
+    "theme": "blue"
+  },
+  {
+    "id": "japanese-pikachu-025-165-sv2a-151-mint-condition-r-257887755403",
+    "ebayItemId": "257887755403",
+    "title": "Japanese Pikachu 025/165 SV2A 151 Mint Condition Read Desc.",
+    "description": "",
+    "game": "Pokémon",
+    "category": "Singles",
+    "productType": "Singles",
+    "language": "Japanese",
+    "condition": "Ungraded",
+    "seller": "Blue Byte",
+    "price": {
+      "amount": 1.17,
+      "currency": "GBP",
+      "prefix": "Buy It Now"
+    },
+    "images": [
+      "https://i.ebayimg.com/images/g/C-QAAeSwh2prFVlr/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/BhgAAeSw7LZrFVl1/s-l1600.jpg"
+    ],
+    "marketplace": "eBay",
+    "marketplaceUrl": "https://www.ebay.co.uk/itm/257887755403?_skw=pokemon&hash=item3c0b4edc8b:g:C-QAAeSwh2prFVlr",
+    "tags": [
+      "pokémon",
+      "singles"
+    ],
+    "featured": false,
+    "status": "available",
+    "createdAt": "2026-12-06",
+    "theme": "blue"
+  },
+  {
+    "id": "30th-anniversary-simplified-chinese-pikachus-29-ca-257887767034",
+    "ebayItemId": "257887767034",
+    "title": "30th Anniversary Simplified Chinese Pikachus (29 Cards) Mint Condition Read Desc",
+    "description": "",
+    "game": "Pokémon",
+    "category": "Singles",
+    "productType": "Mixed Card Bundle",
+    "language": "Chinese",
+    "condition": "Ungraded",
+    "seller": "Blue Byte",
+    "price": {
+      "amount": 15.0,
+      "currency": "GBP",
+      "prefix": "Bid or Buy It Now"
+    },
+    "images": [
+      "https://i.ebayimg.com/images/g/FoMAAeSw7LZrFV0R/s-l1600.jpg"
+    ],
+    "marketplace": "eBay",
+    "marketplaceUrl": "https://www.ebay.co.uk/itm/257887767034?_skw=pokemon&hash=item3c0b4f09fa:g:FoMAAeSw7LZrFV0R",
+    "tags": [
+      "pokémon",
+      "singles"
+    ],
+    "featured": false,
+    "status": "available",
+    "createdAt": "2026-12-06",
+    "theme": "blue",
+    "availableTo": "2026-12-13T13:05:58.000Z"
+  },
+  {
+    "id": "japanese-flareon-136-165-sv2a-151-mint-condition-r-257887757508",
+    "ebayItemId": "257887757508",
+    "title": "Japanese Flareon 136/165 SV2A 151 Mint Condition Read Desc.",
+    "description": "",
+    "game": "Pokémon",
+    "category": "Singles",
+    "productType": "Singles",
+    "language": "Japanese",
+    "condition": "Ungraded",
+    "seller": "Blue Byte",
+    "price": {
+      "amount": 1.2,
+      "currency": "GBP",
+      "prefix": "Buy It Now"
+    },
+    "images": [
+      "https://i.ebayimg.com/images/g/Aq0AAeSwtF1rFVtF/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/5jEAAeSw7TdrFVtM/s-l1600.jpg"
+    ],
+    "marketplace": "eBay",
+    "marketplaceUrl": "https://www.ebay.co.uk/itm/257887757508?_skw=pokemon&hash=item3c0b4ee4c4:g:Aq0AAeSwtF1rFVtF",
+    "tags": [
+      "pokémon",
+      "singles"
+    ],
+    "featured": false,
+    "status": "available",
+    "createdAt": "2026-12-06",
+    "theme": "blue"
+  },
+  {
     "id": "yuka-morii-magneton-japanese-151-082-165-mint-cond-257886924946",
     "ebayItemId": "257886924946",
     "title": "Yuka Morii Magneton Japanese 151 082/165 Mint Condition Read Desc.",
@@ -74,7 +291,7 @@
     "condition": "Ungraded",
     "seller": "Blue Byte",
     "price": {
-      "amount": 2.0,
+      "amount": 1.5,
       "currency": "GBP",
       "prefix": "Buy It Now"
     },
