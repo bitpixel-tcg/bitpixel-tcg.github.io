@@ -1,5 +1,36 @@
 [
   {
+    "id": "english-fuecoco-svp192-horizons-s-v-promo-holo-min-257888211325",
+    "ebayItemId": "257888211325",
+    "title": "English Fuecoco SVP192 Horizons S&V Promo Holo Mint Condition Sealed Read Desc.",
+    "description": "",
+    "game": "Pokémon",
+    "category": "Sealed",
+    "productType": "Sealed Product",
+    "language": "English",
+    "condition": "Ungraded",
+    "seller": "Blue Byte",
+    "price": {
+      "amount": 2.0,
+      "currency": "GBP",
+      "prefix": "Buy It Now"
+    },
+    "images": [
+      "https://i.ebayimg.com/images/g/fDEAAeSwVSFrFcze/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/ZlYAAeSwfIBrFczm/s-l1600.jpg"
+    ],
+    "marketplace": "eBay",
+    "marketplaceUrl": "https://www.ebay.co.uk/itm/257888211325?_skw=pokemon&hash=item3c0b55d17d:g:fDEAAeSwVSFrFcze",
+    "tags": [
+      "pokémon",
+      "sealed"
+    ],
+    "featured": false,
+    "status": "available",
+    "createdAt": "2026-12-06",
+    "theme": "blue"
+  },
+  {
     "id": "japanese-jolteon-135-165-sv2a-151-mint-condition-r-257887756255",
     "ebayItemId": "257887756255",
     "title": "Japanese Jolteon 135/165 SV2A 151 Mint Condition Read Desc.",
@@ -11,7 +42,7 @@
     "condition": "Ungraded",
     "seller": "Blue Byte",
     "price": {
-      "amount": 1.2,
+      "amount": 1.17,
       "currency": "GBP",
       "prefix": "Buy It Now"
     },
@@ -42,7 +73,7 @@
     "condition": "Ungraded",
     "seller": "Blue Byte",
     "price": {
-      "amount": 1.2,
+      "amount": 1.17,
       "currency": "GBP",
       "prefix": "Buy It Now"
     },
@@ -197,7 +228,7 @@
     "condition": "Ungraded",
     "seller": "Blue Byte",
     "price": {
-      "amount": 1.2,
+      "amount": 1.17,
       "currency": "GBP",
       "prefix": "Buy It Now"
     },
@@ -733,7 +764,7 @@
     "condition": "New",
     "seller": "Blue Byte",
     "price": {
-      "amount": 80.0,
+      "amount": 55.0,
       "currency": "GBP",
       "prefix": "Bid or Buy It Now"
     },
@@ -769,7 +800,7 @@
     "condition": "Ungraded",
     "seller": "Blue Byte",
     "price": {
-      "amount": 7.0,
+      "amount": 6.52,
       "currency": "GBP",
       "prefix": "Buy It Now"
     },
@@ -800,7 +831,7 @@
     "condition": "Ungraded",
     "seller": "Blue Byte",
     "price": {
-      "amount": 7.0,
+      "amount": 6.52,
       "currency": "GBP",
       "prefix": "Buy It Now"
     },
@@ -1175,7 +1206,7 @@
     "condition": "Ungraded",
     "seller": "Blue Byte",
     "price": {
-      "amount": 3.0,
+      "amount": 2.24,
       "currency": "GBP",
       "prefix": "Buy It Now"
     },
@@ -1206,7 +1237,7 @@
     "condition": "Ungraded",
     "seller": "Blue Byte",
     "price": {
-      "amount": 16.15,
+      "amount": 15.0,
       "currency": "GBP",
       "prefix": "Buy It Now"
     },
@@ -1239,7 +1270,7 @@
     "condition": "Ungraded",
     "seller": "Blue Byte",
     "price": {
-      "amount": 19.0,
+      "amount": 17.22,
       "currency": "GBP",
       "prefix": "Buy It Now"
     },
@@ -1270,7 +1301,7 @@
     "condition": "Ungraded",
     "seller": "Blue Byte",
     "price": {
-      "amount": 14.0,
+      "amount": 12.94,
       "currency": "GBP",
       "prefix": "Buy It Now"
     },
@@ -1301,7 +1332,7 @@
     "condition": "Ungraded",
     "seller": "Blue Byte",
     "price": {
-      "amount": 14.0,
+      "amount": 12.94,
       "currency": "GBP",
       "prefix": "Buy It Now"
     },
@@ -1332,7 +1363,7 @@
     "condition": "Ungraded",
     "seller": "Blue Byte",
     "price": {
-      "amount": 20.0,
+      "amount": 16.15,
       "currency": "GBP",
       "prefix": "Buy It Now"
     },
@@ -1363,7 +1394,7 @@
     "condition": "Ungraded",
     "seller": "Blue Byte",
     "price": {
-      "amount": 16.0,
+      "amount": 15.0,
       "currency": "GBP",
       "prefix": "Buy It Now"
     },
@@ -1431,7 +1462,7 @@
     "condition": "Ungraded",
     "seller": "Blue Byte",
     "price": {
-      "amount": 25.0,
+      "amount": 21.5,
       "currency": "GBP",
       "prefix": "Buy It Now"
     },
@@ -1562,7 +1593,7 @@
     "condition": "Ungraded",
     "seller": "Blue Byte",
     "price": {
-      "amount": 3.31,
+      "amount": 2.24,
       "currency": "GBP",
       "prefix": "Buy It Now"
     },
@@ -1593,7 +1624,7 @@
     "condition": "Ungraded",
     "seller": "Blue Byte",
     "price": {
-      "amount": 2.24,
+      "amount": 2.0,
       "currency": "GBP",
       "prefix": "Buy It Now"
     },
@@ -1656,7 +1687,7 @@
     "condition": "Ungraded",
     "seller": "Blue Byte",
     "price": {
-      "amount": 3.31,
+      "amount": 3.0,
       "currency": "GBP",
       "prefix": "Buy It Now"
     },
@@ -1702,9 +1733,10 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-11-22",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-06"
   },
   {
     "id": "english-twilight-masquerade-dipplin-ir-170-167-min-257866020277",
@@ -4820,7 +4852,7 @@
     "condition": "Ungraded",
     "seller": "Blue Byte",
     "price": {
-      "amount": 1.5,
+      "amount": 1.17,
       "currency": "GBP",
       "prefix": "Buy It Now"
     },
