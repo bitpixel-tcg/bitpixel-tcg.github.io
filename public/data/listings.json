@@ -1,5 +1,36 @@
 [
   {
+    "id": "teal-mask-ogerpon-svp-123-promo-mint-and-sealed-co-257889040737",
+    "ebayItemId": "257889040737",
+    "title": "Teal Mask Ogerpon SVP 123 Promo Mint and Sealed Condition Read Desc.",
+    "description": "",
+    "game": "Pokémon",
+    "category": "Sealed",
+    "productType": "Sealed Product",
+    "language": "English",
+    "condition": "Ungraded",
+    "seller": "Blue Byte",
+    "price": {
+      "amount": 2.0,
+      "currency": "GBP",
+      "prefix": "Buy It Now"
+    },
+    "images": [
+      "https://i.ebayimg.com/images/g/0TcAAeSwCz9rFqih/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/JHYAAeSwSmprFqip/s-l1600.jpg"
+    ],
+    "marketplace": "eBay",
+    "marketplaceUrl": "https://www.ebay.co.uk/itm/257889040737?_skw=pokemon&hash=item3c0b627961:g:0TcAAeSwCz9rFqih",
+    "tags": [
+      "pokémon",
+      "sealed"
+    ],
+    "featured": false,
+    "status": "available",
+    "createdAt": "2026-12-07",
+    "theme": "blue"
+  },
+  {
     "id": "english-fuecoco-svp192-horizons-s-v-promo-holo-min-257888211325",
     "ebayItemId": "257888211325",
     "title": "English Fuecoco SVP192 Horizons S&V Promo Holo Mint Condition Sealed Read Desc.",
