@@ -561,9 +561,10 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-12-03",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-08"
   },
   {
     "id": "yuka-morii-teddiursa-105-123-mysterious-treasures-257882453335",
