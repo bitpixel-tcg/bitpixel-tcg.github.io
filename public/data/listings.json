@@ -1,5 +1,51 @@
 [
   {
+    "id": "vintage-pokemon-card-bundle-mixed-sets-mixed-condi-257890861914",
+    "ebayItemId": "257890861914",
+    "title": "Vintage Pokemon Card Bundle Mixed Sets Mixed Conditions LP-HP Read Desc.",
+    "description": "",
+    "game": "Pokémon",
+    "category": "Singles",
+    "productType": "Mixed Card Bundle",
+    "language": "English",
+    "condition": "Ungraded",
+    "seller": "Blue Byte",
+    "price": {
+      "amount": 146.3,
+      "currency": "GBP",
+      "prefix": "Bid or Buy It Now"
+    },
+    "images": [
+      "https://i.ebayimg.com/images/g/NW4AAeSwazdrGIES/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/NjQAAeSwaZ1rGIEe/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/CH0AAeSwF41rGIEr/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/MZEAAeSwNXNrGIE3/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/NhYAAeSwcOBrGIFC/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/~UMAAeSw0VVrGIFP/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/CXsAAeSwA8FrGIFb/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/QbIAAeSw~NVrGIFk/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/~J8AAeSwbNprGIFu/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/PccAAeSwdFprGIGB/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/MoAAAeSwilJrGIGS/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/OJAAAeSwcOBrGIGs/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/B~8AAeSw~RdrGIG7/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/DUsAAeSwRlFrGIHF/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/BB0AAeSwJNBrGIHS/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/CbwAAeSwk~xrGIHb/s-l1600.jpg"
+    ],
+    "marketplace": "eBay",
+    "marketplaceUrl": "https://www.ebay.co.uk/itm/257890861914?_skw=card+bundle&hash=item3c0b7e435a:g:NW4AAeSwazdrGIES",
+    "tags": [
+      "pokémon",
+      "singles"
+    ],
+    "featured": false,
+    "status": "available",
+    "createdAt": "2026-12-09",
+    "theme": "blue",
+    "availableTo": "2026-12-15T22:32:34.000Z"
+  },
+  {
     "id": "teal-mask-ogerpon-svp-123-promo-mint-and-sealed-co-257889040737",
     "ebayItemId": "257889040737",
     "title": "Teal Mask Ogerpon SVP 123 Promo Mint and Sealed Condition Read Desc.",
@@ -815,10 +861,11 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-12-02",
     "theme": "blue",
-    "availableTo": "2026-12-08T20:57:51.000Z"
+    "availableTo": "2026-12-08T20:57:51.000Z",
+    "endedAt": "2026-12-09"
   },
   {
     "id": "yuka-morii-vintage-corsola-37-75-neo-discovery-nea-257879509745",
