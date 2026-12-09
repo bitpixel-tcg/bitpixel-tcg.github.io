@@ -1333,9 +1333,10 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-11-27",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-09"
   },
   {
     "id": "yuka-morii-vintage-lickitung-aquapolis-e-reader-90-257873443264",
