@@ -1,5 +1,37 @@
 [
   {
+    "id": "mixed-set-unsorted-pokemon-deck-cards-lp-nm-read-d-257896145513",
+    "ebayItemId": "257896145513",
+    "title": "Mixed Set Unsorted Pokemon Deck Cards LP/NM Read Desc. (+ 100 Free Yugioh Cards)",
+    "description": "",
+    "game": "Yu-Gi-Oh!",
+    "category": "Singles",
+    "productType": "Singles",
+    "language": "English",
+    "condition": "Used",
+    "seller": "Blue Byte",
+    "price": {
+      "amount": 7.0,
+      "currency": "GBP",
+      "prefix": "Bid or Buy It Now"
+    },
+    "images": [
+      "https://i.ebayimg.com/images/g/KfUAAeSwF2Jq6g-0/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/JEEAAeSwmANq6g-9/s-l1600.jpg"
+    ],
+    "marketplace": "eBay",
+    "marketplaceUrl": "https://www.ebay.co.uk/itm/257896145513?_skw=yu-gi-oh&hash=item3c0bcee269:g:KfUAAeSwF2Jq6g-0",
+    "tags": [
+      "singles",
+      "yugioh"
+    ],
+    "featured": false,
+    "status": "available",
+    "createdAt": "2026-12-13",
+    "theme": "blue",
+    "availableTo": "2026-12-19T22:42:33.000Z"
+  },
+  {
     "id": "pokemon-30th-anniversary-poster-collection-sealed-257893177026",
     "ebayItemId": "257893177026",
     "title": "Pokemon 30th Anniversary Poster Collection Sealed.",
@@ -306,7 +338,7 @@
     "condition": "Ungraded",
     "seller": "Blue Byte",
     "price": {
-      "amount": 15.0,
+      "amount": 10.0,
       "currency": "GBP",
       "prefix": "Bid or Buy It Now"
     },
@@ -1399,9 +1431,10 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-11-26",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-13"
   },
   {
     "id": "yuka-morii-vintage-sunflora-31-123-heartgold-souls-257873645012",
