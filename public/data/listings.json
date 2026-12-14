@@ -1,8 +1,39 @@
 [
   {
+    "id": "pokemon-30th-anniversary-poster-collection-sealed-257896810224",
+    "ebayItemId": "257896810224",
+    "title": "Pokemon 30th Anniversary Poster Collection Sealed.",
+    "description": "",
+    "game": "Pokémon",
+    "category": "Sealed",
+    "productType": "Sealed Product",
+    "language": "English",
+    "condition": "New/Factory Sealed",
+    "seller": "Blue Byte",
+    "price": {
+      "amount": 23.58,
+      "currency": "GBP",
+      "prefix": "Buy It Now"
+    },
+    "images": [
+      "https://i.ebayimg.com/images/g/DlgAAeSwRl5rGuwg/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/~GMAAeSwtyhrGuww/s-l1600.jpg"
+    ],
+    "marketplace": "eBay",
+    "marketplaceUrl": "https://www.ebay.co.uk/itm/257896810224?_skw=pokemon&hash=item3c0bd906f0:g:DlgAAeSwRl5rGuwg",
+    "tags": [
+      "pokémon",
+      "sealed"
+    ],
+    "featured": false,
+    "status": "available",
+    "createdAt": "2026-12-14",
+    "theme": "blue"
+  },
+  {
     "id": "mixed-set-unsorted-pokemon-deck-cards-lp-nm-read-d-257896145513",
     "ebayItemId": "257896145513",
-    "title": "Mixed Set Unsorted Pokemon Deck Cards LP/NM Read Desc. (+ 100 Free Yugioh Cards)",
+    "title": "Mixed Set Unsorted Pokemon Cards LP/NM Read Desc. (+ 100 Free Yugioh Cards)",
     "description": "",
     "game": "Yu-Gi-Oh!",
     "category": "Singles",
@@ -11,7 +42,7 @@
     "condition": "Used",
     "seller": "Blue Byte",
     "price": {
-      "amount": 7.0,
+      "amount": 5.0,
       "currency": "GBP",
       "prefix": "Bid or Buy It Now"
     },
@@ -167,9 +198,10 @@
       "sealed"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-12-06",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-14"
   },
   {
     "id": "japanese-jolteon-135-165-sv2a-151-mint-condition-r-257887756255",
@@ -352,10 +384,11 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-12-06",
     "theme": "blue",
-    "availableTo": "2026-12-13T13:05:58.000Z"
+    "availableTo": "2026-12-13T13:05:58.000Z",
+    "endedAt": "2026-12-14"
   },
   {
     "id": "japanese-flareon-136-165-sv2a-151-mint-condition-r-257887757508",
@@ -1624,9 +1657,10 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-11-25",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-14"
   },
   {
     "id": "vintage-yuka-morii-squirtle-131-165-expedition-e-r-257870130782",
