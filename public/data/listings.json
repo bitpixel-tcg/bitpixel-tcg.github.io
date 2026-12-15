@@ -1,5 +1,43 @@
 [
   {
+    "id": "30th-anniversary-chinese-bundle-pikas-exs-sir-s-cl-257898538551",
+    "ebayItemId": "257898538551",
+    "title": "30th Anniversary Chinese Bundle Pikas Exs SIR's Classics +More Mint Read Desc",
+    "description": "",
+    "game": "Pokémon",
+    "category": "Singles",
+    "productType": "Mixed Card Bundle",
+    "language": "Chinese",
+    "condition": "Used",
+    "seller": "Blue Byte",
+    "price": {
+      "amount": 42.3,
+      "currency": "GBP",
+      "prefix": "Bid or Buy It Now"
+    },
+    "images": [
+      "https://i.ebayimg.com/images/g/piMAAeSwb1trIGMU/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/scIAAeSwtflrIGMR/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/fLYAAeSw2YBrIGNB/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/oY4AAeSwPLtrIGMf/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/m0kAAeSwzDNrIGMo/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/m1QAAeSw8KtrIGM6/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/yy4AAeSwLbRrIGMx/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/xcEAAeSwhnprIGL3/s-l1600.jpg"
+    ],
+    "marketplace": "eBay",
+    "marketplaceUrl": "https://www.ebay.co.uk/itm/257898538551?_skw=card+bundle&hash=item3c0bf36637:g:piMAAeSwb1trIGMU",
+    "tags": [
+      "pokémon",
+      "singles"
+    ],
+    "featured": false,
+    "status": "available",
+    "createdAt": "2026-12-15",
+    "theme": "blue",
+    "availableTo": "2026-12-21T21:50:10.000Z"
+  },
+  {
     "id": "pokemon-30th-anniversary-poster-collection-sealed-257896810224",
     "ebayItemId": "257896810224",
     "title": "Pokemon 30th Anniversary Poster Collection Sealed.",
@@ -1820,9 +1858,10 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-11-22",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-15"
   },
   {
     "id": "english-twilight-masquerade-legacy-energy-167-167-257866133759",
@@ -2311,9 +2350,10 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-11-16",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-15"
   },
   {
     "id": "30th-anniversary-simplified-chinese-groudon-kyogre-257855165328",
@@ -2342,9 +2382,10 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-11-16",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-15"
   },
   {
     "id": "30th-anniversary-simplified-chinese-pikachus-mint-257855084707",
