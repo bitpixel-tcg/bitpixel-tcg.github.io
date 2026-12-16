@@ -64,9 +64,10 @@
       "sealed"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-12-14",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-16"
   },
   {
     "id": "mixed-set-unsorted-pokemon-deck-cards-lp-nm-read-d-257896145513",
@@ -173,10 +174,11 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-12-09",
     "theme": "blue",
-    "availableTo": "2026-12-15T22:32:34.000Z"
+    "availableTo": "2026-12-15T22:32:34.000Z",
+    "endedAt": "2026-12-16"
   },
   {
     "id": "teal-mask-ogerpon-svp-123-promo-mint-and-sealed-co-257889040737",
