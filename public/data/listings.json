@@ -1567,9 +1567,10 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-11-26",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-16"
   },
   {
     "id": "yuka-morri-vintage-tangela-30-112-fire-red-leaf-gr-257873472368",
