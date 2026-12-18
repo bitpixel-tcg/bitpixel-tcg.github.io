@@ -57,9 +57,10 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-12-17",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-18"
   },
   {
     "id": "japanese-151-snorlax-181-mint-condition-257902363711",
@@ -305,9 +306,10 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-12-17",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-18"
   },
   {
     "id": "30th-anniversary-fuecoco-ex-147-mint-condition-pac-257901808748",
