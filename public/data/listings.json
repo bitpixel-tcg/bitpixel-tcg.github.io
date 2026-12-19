@@ -1093,10 +1093,11 @@
       "yugioh"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-12-13",
     "theme": "blue",
-    "availableTo": "2026-12-19T22:42:33.000Z"
+    "availableTo": "2026-12-19T22:42:33.000Z",
+    "endedAt": "2026-12-19"
   },
   {
     "id": "pokemon-30th-anniversary-poster-collection-sealed-257893177026",
