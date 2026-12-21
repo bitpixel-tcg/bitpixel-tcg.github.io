@@ -385,9 +385,10 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-12-18",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-21"
   },
   {
     "id": "30th-anniversary-gengar-ex-090-mint-condition-pack-257904058310",
@@ -697,9 +698,10 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-12-17",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-21"
   },
   {
     "id": "japanese-151-wartortle-171-mint-condition-257902375401",
