@@ -1044,9 +1044,10 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-12-17",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-23"
   },
   {
     "id": "30th-anniversary-chinese-bundle-pikas-exs-sir-s-cl-257898538551",
