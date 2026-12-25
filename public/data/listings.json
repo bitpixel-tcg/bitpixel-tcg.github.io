@@ -576,9 +576,10 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-12-18",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-25"
   },
   {
     "id": "30th-anniversary-espeon-ex-070-mint-condition-pack-257904041609",
@@ -1079,9 +1080,10 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-12-17",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-25"
   },
   {
     "id": "30th-anniversary-chandelure-137-mint-condition-pac-257901834769",
@@ -1110,9 +1112,10 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-12-17",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-25"
   },
   {
     "id": "30th-anniversary-kommo-o-143-mint-condition-pack-f-257901833662",
