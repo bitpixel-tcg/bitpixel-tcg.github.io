@@ -2997,9 +2997,10 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-11-22",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-26"
   },
   {
     "id": "english-twilight-masquerade-bloodmoon-ursaluna-ex-257866094188",
