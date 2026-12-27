@@ -61,9 +61,10 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-12-23",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-27"
   },
   {
     "id": "pokemon-huge-code-card-haul-all-unused-includes-sp-257912555942",
@@ -514,9 +515,10 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-12-18",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-27"
   },
   {
     "id": "30th-anniversary-sylveon-ex-071-mint-condition-pac-257904028103",
@@ -955,9 +957,10 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-12-17",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-27"
   },
   {
     "id": "30th-anniversary-greninja-ex-148-mint-condition-pa-257901810492",
@@ -1050,9 +1053,10 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-12-17",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-27"
   },
   {
     "id": "30th-anniversary-lycanroc-138-mint-condition-pack-257901832916",
@@ -2604,9 +2608,10 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-11-27",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-27"
   },
   {
     "id": "english-unbroken-bonds-marshadow-machamp-tag-team-257874116856",
