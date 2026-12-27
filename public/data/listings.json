@@ -828,9 +828,10 @@
       "singles"
     ],
     "featured": false,
-    "status": "available",
+    "status": "sold",
     "createdAt": "2026-12-17",
-    "theme": "blue"
+    "theme": "blue",
+    "endedAt": "2026-12-27"
   },
   {
     "id": "japanese-151-caterpie-172-mint-condition-257902370376",
